@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=808a22c299eb00243742d78eac72b569a9ad7f257299a50bd30dbbc6c3296246 -->
+<!-- phil-dev source-sha256=9a3ee5df20e612379e32ee2a853ba40ea09c1662e28c5de872f67844fdedf0b8 -->
 # Journal des modifications
 
 [English](CHANGELOG.md)
@@ -7,7 +7,13 @@ Tous les changements notables de `tilttek/rpg-systems` seront consignés dans ce
 
 Les mises à jour devraient suivre les principes de [Keep a CHANGELOG](https://keepachangelog.com/).
 
-## Non publié
+## 0.1.2-alpha - 2026-12-16
+
+### Modifié
+
+- Exige `phil/url` 0.2, la version mineure publiée le 2026-12-15, et aucune plus ancienne.
+
+## 0.1.1-alpha - 2026-12-08
 
 ### Sécurité
 
