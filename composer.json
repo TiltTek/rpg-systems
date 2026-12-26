@@ -27,9 +27,10 @@
         "composer-runtime-api": "^2.2",
         "phil/url": "^0.2@dev || ^0.3@dev",
         "symfony/yaml": "^8.2",
-        "tilttek/dice": "^0.3@dev"
+        "tilttek/dice": "^0.4@dev"
     },
     "require-dev": {
+        "phil/bench": "^0.1@dev",
         "phpunit/phpunit": "^13.4"
     },
     "minimum-stability": "dev",
@@ -46,7 +47,7 @@
     },
     "extra": {
         "branch-alias": {
-            "dev-main": "0.1.x-dev"
+            "dev-main": "0.2.x-dev"
         }
     }
 }
